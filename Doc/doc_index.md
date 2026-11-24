@@ -1,15 +1,15 @@
-﻿# ladder-speed: Documentation Index
+# ladder-speed: Documentation Index
 
 Welcome to the central documentation hub for **ladder-speed**. This project follows the **Zenith Protocol v2.1** documentation standard.
 
-## ?? Navigation
+## 📌 Navigation
 
 ### [Core Concepts](Concept/)
 *   **[Original Design Document](Concept/concept_ladder-speed.md)**
 
 ### [Development](Develop/)
 *   **[Architecture](Develop/Architecture/)**
-*   **[Changelogs](Develop/Changelogs/History.md)**
+*   **[Changelogs](Develop/Changelogs/)**
 *   **[Audit Logs](Develop/Audit/)**
 
 ### [Player Guide](Players/)
@@ -18,10 +18,8 @@ Welcome to the central documentation hub for **ladder-speed**. This project foll
 
 ---
 
-## ??? Media & Assets
+## 🖼️ Media & Assets
 *   Explore the **[Media folder](Media/)**
-
----
 
 ---
 ## 🧭 Navigation
