@@ -79,7 +79,7 @@ To launch a development client environment directly via Gradle Loom:
 ## 📜 作成者とライセンス
 
 - **Author & Creator**: Dasik (Rifaditya)
-- **License**: GNU General Public License v3.0 (GPLv3)
+- **License**: [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)
 - **Project Collection**: Instant Gratification Collection
 - **Repository**: [GitHub Source](https://github.com/Rifaditya/Instant-Gratification-ladder-speed)
 
